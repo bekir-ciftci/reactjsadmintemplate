@@ -54,11 +54,8 @@ const Sidebar = () => {
           <MenuItem onClick={() => setIsCollapsed(!isCollapsed)} icon={isCollapsed ? <MenuOutlinedIcon /> : undefined} style={{color: colors.grey[100]}} >
             {!isCollapsed && (
               <Box display="flex" justifyContent="space-between" alignItems="center" ml="10px" >
-              <Box display="flex" justifyContent="center" alignItems="center">
-                <img alt="logo" width="70px" height="70px" src={`../../assets/logo1.png`} style={{ cursor: "pointer"}}/>
-              </Box>
-                <Typography variant="h3" color={colors.grey[100]}>
-                  BEKO
+                <Typography variant="h3" color={colors.blue[500]}>
+                  LOGO
                 </Typography>
                 <IconButton onClick={() => setIsCollapsed(!isCollapsed)}>
                   <MenuOutlinedIcon />
