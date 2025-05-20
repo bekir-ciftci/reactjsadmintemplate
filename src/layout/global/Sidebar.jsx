@@ -54,7 +54,7 @@ const Sidebar = () => {
           <MenuItem onClick={() => setIsCollapsed(!isCollapsed)} icon={isCollapsed ? <MenuOutlinedIcon /> : undefined} style={{color: colors.grey[100]}} >
             {!isCollapsed && (
               <Box display="flex" justifyContent="space-between" alignItems="center" ml="10px" >
-                <Typography variant="h3" color={colors.blue[500]}>
+                <Typography variant="h3" color={colors.grey[100]}>
                   LOGO
                 </Typography>
                 <IconButton onClick={() => setIsCollapsed(!isCollapsed)}>
